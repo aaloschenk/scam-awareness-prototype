@@ -63,9 +63,12 @@ const firstSteps = [
 
 function home() {
   const featured = [
-    [10, 'Звонок якобы из банка', 'coins'],
-    [19, 'Фальшивая доставка', 'box'],
-    [9, 'Подработка от имени Uzum', 'tools'],
+    [9, 'tools.png'],
+    [29, 'photo.svg'],
+    [28, 'scam-wheel.png'],
+    [11, 'chat.svg'],
+    [10, 'coins.png', 'Звонок якобы из банка'],
+    [19, 'box.png', 'Фальшивая доставка'],
   ];
   return `
     <section class="hero home-hero">
@@ -82,11 +85,11 @@ function home() {
     </section>
     <section class="sheet" id="popular"><div class="container">
       <h2>Популярные схемы</h2>
-      <div class="three-column">${featured.map(([id, title, asset]) => `
+      <div class="three-column">${featured.map(([id, asset, title = byId.get(id).title]) => `
         <a class="featured" href="#/scheme/${id}">
-          <h3>${title}</h3><p>${escapeHtml(byId.get(id).description.replace(/\.$/, ''))}</p>
+          <h3>${escapeHtml(title)}</h3><p>${escapeHtml(byId.get(id).description.replace(/\.$/, ''))}</p>
           <div class="featured-bottom">
-            <span class="tag">Подробнее</span><img src="assets/${asset}.png" alt="">
+            <span class="tag">Подробнее</span><img src="assets/${asset}" alt="">
           </div>
         </a>`).join('')}</div>
       ${button('#/schemes', 'Ко всем схемам')}
