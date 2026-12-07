@@ -64,7 +64,7 @@ const firstSteps = [
 function home() {
   const featured = [
     [9, 'tools.png'],
-    [29, 'photo.svg'],
+    [29, 'featured-apk.png'],
     [28, 'featured-wheel.png'],
     [11, 'featured-relative.png'],
     [10, 'coins.png', 'Звонок якобы из банка'],
