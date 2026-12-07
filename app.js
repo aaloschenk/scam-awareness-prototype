@@ -65,7 +65,7 @@ function home() {
   const featured = [
     [9, 'tools.png'],
     [29, 'photo.svg'],
-    [28, 'scam-wheel.png'],
+    [28, 'featured-wheel.png'],
     [11, 'chat.svg'],
     [10, 'coins.png', 'Звонок якобы из банка'],
     [19, 'box.png', 'Фальшивая доставка'],
