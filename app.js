@@ -66,7 +66,7 @@ function home() {
     [9, 'tools.png'],
     [29, 'photo.svg'],
     [28, 'featured-wheel.png'],
-    [11, 'chat.svg'],
+    [11, 'featured-relative.png'],
     [10, 'coins.png', 'Звонок якобы из банка'],
     [19, 'box.png', 'Фальшивая доставка'],
   ];
