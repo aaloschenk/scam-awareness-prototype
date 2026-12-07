@@ -72,7 +72,10 @@ function home() {
       <div class="container hero-inner">
         <div class="hero-copy"><h1>Безопасность<br>начинается<br>со&nbsp;знаний</h1>
           <p>Разбираем схемы мошенников на реальных примерах и рассказываем, как защитить свои деньги и не попасться на обман</p>
-          <a class="pill dark hero-cta" href="#/schemes">Разобраться</a>
+          <div class="hero-actions">
+            <a class="pill dark" href="#/schemes">Разобраться</a>
+            <a class="pill hero-game-link" href="${escapeHtml(document.querySelector('.footer-play').href)}">Проверить себя</a>
+          </div>
         </div>
         <img class="hero-art" src="assets/hero.png" alt="">
       </div>
